@@ -12,6 +12,8 @@ Things i love:
 4)  AURORA
 5)  tigers
 6)  theology
+7)  classical music and chiors
+8)  danish christmas songs
 
 ---------- favourite fandoms
 - hsr
@@ -19,7 +21,8 @@ Things i love:
 - Hannibal
 - danmei
 - saints and other orthodox things (｡· ⩊ ·｡)
-...
+
+
 
 
 ps. My strawpage is super old i know its blury and bad... gulp... 
