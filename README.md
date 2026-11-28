@@ -14,11 +14,11 @@ Things i love:
 6)  theology
 
 ---------- favourite fandoms
-hsr
-mlp
-Hannibal
-danmei
-saints and other orthodox things (｡· ⩊ ·｡)
+- hsr
+- mlp
+- Hannibal
+- danmei
+- saints and other orthodox things (｡· ⩊ ·｡)
 ...
 
 
