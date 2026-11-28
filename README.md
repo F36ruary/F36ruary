@@ -1,5 +1,6 @@
                           
-<img width="735" height="455" alt="image" src="https://github.com/user-attachments/assets/bfc33444-fbf8-48ef-94f8-b0c4e09f5de5" />
+<img width="735" height="490" alt="image" src="https://github.com/user-attachments/assets/12db4f06-a063-460b-a177-8b2b2c02d4d4" />
+
 
 <img width="301" height="137" alt="Adobe Express - file (1)" src="https://github.com/user-attachments/assets/aa467596-c38d-4cc6-b44b-e8219a73eb01" /> 
 
@@ -13,7 +14,7 @@ Things i love:
 
 ps. My strawpage is super old i know its blury and bad... gulp... 
 
-<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/5976fa2c-c4a2-4e00-b7f0-eb92fb2f3e98" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/17f64bd0-a65a-45cf-b89f-4a7a6724e7f5" /> <img width="250" height="182" alt="image" src="https://github.com/user-attachments/assets/69cb1775-20bd-4217-9f3e-723af04e4dff" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/ea3acfe0-8916-4fad-825a-2a8f004e7367" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/9efd009d-69da-490e-8269-8699cae817c2" />
+
 
 
 <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/49dc0299-9705-446e-913a-cb6cb1f4f303" />
